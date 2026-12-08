@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1480-running-sum-of-1d-array](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
+| [1920-build-array-from-permutation](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 | [2942-find-words-containing-character](https://github.com/Nandhini1978/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Nandhini1978/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## String
@@ -99,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
