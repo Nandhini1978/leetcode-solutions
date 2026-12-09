@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0198-house-robber) |
 | [0561-array-partition](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0561-array-partition) |
+| [0643-maximum-average-subarray-i](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0733-flood-fill) |
 | [0997-find-the-town-judge](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0997-find-the-town-judge) |
@@ -106,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1920-build-array-from-permutation) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Nandhini1978/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
