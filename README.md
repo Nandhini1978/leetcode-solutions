@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1816-truncate-sentence](https://github.com/Nandhini1978/leetcode-solutions/tree/master/1816-truncate-sentence) |
 | [2299-strong-password-checker-ii](https://github.com/Nandhini1978/leetcode-solutions/tree/master/2299-strong-password-checker-ii) |
+| [2490-circular-sentence](https://github.com/Nandhini1978/leetcode-solutions/tree/master/2490-circular-sentence) |
 | [2678-number-of-senior-citizens](https://github.com/Nandhini1978/leetcode-solutions/tree/master/2678-number-of-senior-citizens) |
 | [2942-find-words-containing-character](https://github.com/Nandhini1978/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Nandhini1978/leetcode-solutions/tree/master/3110-score-of-a-string) |
